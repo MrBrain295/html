@@ -38895,7 +38895,7 @@ interface <dfn interface>MediaError</dfn> {
 
   <hr>
 
-<!--v3BUF (when readding this, also add a domintro block)
+<!--v3BUF (when re-adding this, also add a domintro block)
   <p>The <dfn><code data-x="dom-media-bufferingRate">bufferingRate</code></dfn> attribute must return
   the average number of bits received per second for the current download over the past few seconds.
   If there is no download in progress, the attribute must return 0.</p>
@@ -55585,7 +55585,7 @@ interface <dfn interface>HTMLButtonElement</dfn> : <span>HTMLElement</span> {
 
      <li><p>If <var>element</var>'s <code data-x="attr-button-type">type</code> attribute is in the
      <span data-x="attr-button-type-auto-state">Auto</span> state, then return.</p></li>
-     <!-- We do this for compatability and plan to remove this restriction in future, see
+     <!-- We do this for compatibility and plan to remove this restriction in future, see
           https://github.com/whatwg/html/issues/10832 -->
     </ol>
    </li>
@@ -65062,7 +65062,7 @@ interface <dfn interface>HTMLDialogElement</dfn> : <span>HTMLElement</span> {
     data-x="dom-dialog-close">close()</code> method (including firing a <code
     data-x="event-close">close</code> event).</p>
 
-    <p>This is a helper utility that can be used to consolidate cancelation and closing logic into
+    <p>This is a helper utility that can be used to consolidate cancellation and closing logic into
     the <code data-x="event-cancel">cancel</code> and <code data-x="event-close">close</code> event
     handlers, by having all non-<span data-x="close request">close request</span> closing
     affordances call this method.</p>
@@ -74439,7 +74439,7 @@ console.log(pixels.data[2]);
   data-x="dom-context-2d-filter">filter</code> = ""</code>, <code
   data-x=""><var>context</var>.<code data-x="dom-context-2d-filter">filter</code> = null</code>,
   and <code data-x=""><var>context</var>.<code data-x="dom-context-2d-filter">filter</code> =
-  undefined</code> are all treated as unparseable inputs and the value of the <span
+  undefined</code> are all treated as unparsable inputs and the value of the <span
   data-x="concept-canvas-current-filter">current filter</span> is left unchanged.</p>
 
   <p>Coordinates used in the value of the <span data-x="concept-canvas-current-filter">current
@@ -78331,7 +78331,7 @@ dictionary <dfn dictionary>ValidityStateFlags</dfn> {
   </dl>
 
   <p w-dev>By using the <code data-x="">role</code> and <code data-x="">aria*</code> properties of
-  <code>ElementInternals</code>, custom element authors can set default accessibile roles, states,
+  <code>ElementInternals</code>, custom element authors can set default accessible roles, states,
   and property values for their custom element, similar to how native elements behave. See <a
   href="#custom-elements-accessibility-example">the example above</a> for more details.</p>
 
@@ -79820,7 +79820,7 @@ Demos:
   <!-- NON-NORMATIVE SECTION -->
 
   <p>The examples in the previous section show how information could be marked up on a page that
-  doesn't expect its microdata to be re-used. Microdata is most useful, though, when it is used in
+  doesn't expect its microdata to be reused. Microdata is most useful, though, when it is used in
   contexts where other authors and readers are able to cooperate to make new uses of the markup.</p>
 
   <p>For this purpose, it is necessary to give each <span data-x="concept-item">item</span> a type,
@@ -79916,7 +79916,7 @@ Demos:
 
   <p>Using microdata means using a vocabulary. For some purposes, an ad-hoc vocabulary is adequate.
   For others, a vocabulary will need to be designed. Where possible, authors are encouraged to
-  re-use existing vocabularies, as this makes content re-use easier.</p>
+  reuse existing vocabularies, as this makes content reuse easier.</p>
 
   <p>When designing new vocabularies, identifiers can be created either using <span
   data-x="URL">URLs</span>, or, for properties, as plain words (with no dots or colons). For URLs,
@@ -87965,7 +87965,7 @@ dictionary <dfn dictionary>CloseWatcherOptions</dfn> {
     <code data-x="event-close">close</code> event before deactivating the close watcher as if <code
     data-x="dom-CloseWatcher-destroy">watcher.destroy()</code> was called.</p>
 
-    <p>This is a helper utility that can be used to consolidate cancelation and closing logic into
+    <p>This is a helper utility that can be used to consolidate cancellation and closing logic into
     the <code data-x="event-cancel">cancel</code> and <code data-x="event-close">close</code> event
     handlers, by having all non-<span>close request</span> closing affordances call this method.</p>
    </dd>
@@ -89963,7 +89963,7 @@ dictionary <dfn dictionary>DragEventInit</dfn> : <span>MouseEventInit</span> {
 
        <li><p>If the <span>current target element</span> is a DOM element, <span>fire a DND
        event</span> named <code data-x="event-dnd-dragleave">dragleave</code> at it; otherwise, if
-       it is not null, use platform-specific conventions for drag cancelation.</p></li>
+       it is not null, use platform-specific conventions for drag cancellation.</p></li>
 
        <li><p>Set the <span>current drag operation</span> to "<code
        data-x="concept-current-drag-operation-none">none</code>".</p></li>
@@ -95869,7 +95869,7 @@ dictionary <dfn dictionary>WindowPostMessageOptions</dfn> : <span>StructuredSeri
   </div>
 
   <div class="example">
-   <p>The two seperate iterations mean that in the following example, hosted on <code
+   <p>The two separate iterations mean that in the following example, hosted on <code
    data-x="">https://example.org/</code>, assuming <code data-x="">https://elsewhere.example/</code>
    sets <code data-x="dom-name">window.name</code> to "<code data-x="">spices</code>", evaluating
    <code data-x="">window.spices</code> after everything has loaded will yield undefined:</p>
@@ -99274,7 +99274,7 @@ interface <dfn interface>NavigationHistoryEntry</dfn> : <span>EventTarget</span>
     data-x="dom-NavigationReloadOptions-state">state</code>, which behave as described above.</p>
 
     <p>The default behavior of performing a from-network-or-cache reload of the current page can be
-    overriden by the using the <code
+    overridden by the using the <code
     data-x="dom-NavigateEvent-intercept">navigateEvent.intercept()</code> method. Doing so will mean
     this call only updates state or passes along the appropriate <code
     data-x="dom-NavigationOptions-info">info</code>, plus performing whater actions the <code
@@ -103024,7 +103024,7 @@ interface <dfn interface>NotRestoredReasons</dfn> {
    representation of a series of documents. They correspond 1:1 with <code>WindowProxy</code>
    objects. Each navigable can present a series of browsing contexts, with <a
    href="#browsing-context-group-switches-due-to-cross-origin-opener-policy">switches</a> between
-   those browsing contexts occuring under certain well-defined circumstances.</p></li>
+   those browsing contexts occurring under certain well-defined circumstances.</p></li>
   </ul>
 
   <p>Most of this standard works in the language of navigables, but certain APIs expose the
@@ -103594,7 +103594,7 @@ interface <dfn interface>NotRestoredReasons</dfn> {
   <p><span data-x="Jake diagram">Jake diagrams</span> are a powerful tool for visualizing the
   interactions of multiple navigables, navigations, and traversals. They cannot capture every
   possible interaction &mdash; for example, they only work with a single level of nesting &mdash;
-  but we will have ocassion to use them to illustrate several complex situations throughout this
+  but we will have occasion to use them to illustrate several complex situations throughout this
   standard.</p>
 
   <p class="note"><span data-x="Jake diagram">Jake diagrams</span> are named after their creator,
@@ -108909,7 +108909,7 @@ location.href = '#foo';</code></pre>
      <p>By the end of this loop we will be in one of these scenarios:</p>
 
      <ul>
-      <li><p><var>locationURL</var> is failure, because of an unparseable `<code
+      <li><p><var>locationURL</var> is failure, because of an unparsable `<code
       data-x="">Location</code>` header.</p></li>
 
       <li><p><var>locationURL</var> is null, either because <var>response</var> is a <span>network
@@ -109295,7 +109295,7 @@ location.href = '#foo';</code></pre>
   <var>userInvolvement</var>, and "<code data-x="dom-NavigationType-traverse">traverse</code>".</p>
   </div>
 
-  <p class="note">When resuming a traverse, we are already past the cancelation, initiator, and
+  <p class="note">When resuming a traverse, we are already past the cancellation, initiator, and
   source snapshot checks, and this traversal has already been determined to be a same-document
   traversal. Hence, we can pass false and null for those arguments.</p>
 
@@ -109306,7 +109306,7 @@ location.href = '#foo';</code></pre>
   <div algorithm>
   <p id="update-the-session-history-with-the-new-page">To <dfn>apply the history step</dfn> given a
   non-negative integer <var>step</var> to a <span>traversable navigable</span>
-  <var>traversable</var>, with boolean <var>checkForCancelation</var>, <span>source snapshot
+  <var>traversable</var>, with boolean <var>checkForcancellation</var>, <span>source snapshot
   params</span>-or-null <var>sourceSnapshotParams</var>, <span>navigable</span>-or-null
   <var>initiatorToCheck</var>, <span>user navigation involvement</span> <var>userInvolvement</var>,
   and <code>NavigationType</code>-or-null <var>navigationType</var>, perform the following steps.
@@ -109339,7 +109339,7 @@ location.href = '#foo';</code></pre>
    that might experience a cross-document traversal</span> given <var>traversable</var> and
    <var>targetStep</var>.</p></li>
 
-   <li><p>If <var>checkForCancelation</var> is true, and the result of <span>checking if unloading
+   <li><p>If <var>checkForcancellation</var> is true, and the result of <span>checking if unloading
    is canceled</span> given <var>navigablesCrossingDocuments</var>, <var>traversable</var>,
    <var>targetStep</var>, and <var>userInvolvement</var> is not "<code data-x="">continue</code>",
    then return that result.</p></li>
@@ -109587,7 +109587,7 @@ location.href = '#foo';</code></pre>
         state</span> to <span>StructuredSerializeForStorage</span>(null).</p>
 
         <p class="note">This clears history state when the origin changed vs a previous load of
-        <var>targetEntry</var> without a redirect occuring. This can happen due to a change in CSP
+        <var>targetEntry</var> without a redirect occurring. This can happen due to a change in CSP
         sandbox headers.</p>
        </li>
 
@@ -112989,7 +112989,7 @@ new PaymentRequest(&hellip;); // Allowed to use
 
         <ol>
          <li><p>The user agent may <span>report a warning to the console</span> indicating that the
-         supplied URL string was unparseable.</p></li>
+         supplied URL string was unparsable.</p></li>
 
          <li><p><span>Continue</span>.</p></li>
         </ol>
@@ -113647,7 +113647,7 @@ new PaymentRequest(&hellip;); // Allowed to use
 
    <p>Note that because of how <span>consider speculative loads</span> queues a microtask, by the
    time the <span>inner consider speculative loads steps</span> are run, multiple updates (or <a
-   href="#step-prefetch-record-cancel-and-discard">cancelations</a>) might be processed
+   href="#step-prefetch-record-cancel-and-discard">cancellations</a>) might be processed
    together.</p>
   </div>
 
@@ -126391,7 +126391,7 @@ interface <dfn interface>ImageData</dfn> {
 </code></pre>
 
   <p>An <code>ImageData</code> object <dfn data-x="concept-imagedata-bitmap-representation">
-  represents a rectanglar bitmap</dfn> with width equal to the <code data-x="dom-imagedata-width">
+  represents a rectangular bitmap</dfn> with width equal to the <code data-x="dom-imagedata-width">
   width</code> attribute and height equal to the <code data-x="dom-imagedata-height">height</code>
   attribute. The pixel values of this bitmap are stored in the <code data-x="dom-imagedata-data">
   data</code> attribute in left-to-right order, row by row from top to bottom, starting with 0 for
